@@ -8,7 +8,7 @@ package main
 import (
 	"log"
 
-	"github.com/ALiwoto/argparser/argparser"
+	"github.com/AnimeKaizoku/argparser/argparser"
 )
 
 const boolTest = "/test --flag1 true --flag2 on" +

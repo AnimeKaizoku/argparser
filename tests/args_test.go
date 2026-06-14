@@ -9,7 +9,7 @@ import (
 	"log"
 	"testing"
 
-	"github.com/ALiwoto/argparser/argparser"
+	"github.com/AnimeKaizoku/argparser/argparser"
 )
 
 const (

@@ -9,7 +9,7 @@ import (
 	"strconv"
 	"strings"
 
-	ws "github.com/ALiwoto/ssg/ssg"
+	ws "github.com/AnimeKaizoku/ssg/ssg"
 )
 
 //---------------------------------------------------------

@@ -1,4 +1,4 @@
-module github.com/ALiwoto/argparser/examples
+module github.com/AnimeKaizoku/argparser/examples
 
 go 1.16
 

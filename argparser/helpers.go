@@ -9,7 +9,7 @@ import (
 	"errors"
 	"strings"
 
-	ws "github.com/ALiwoto/ssg/ssg"
+	ws "github.com/AnimeKaizoku/ssg/ssg"
 )
 
 func ParseArg(text string, prefixes []rune) (e *EventArgs, err error) {
